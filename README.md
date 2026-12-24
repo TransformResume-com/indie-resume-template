@@ -10,6 +10,14 @@
 
 A one-page A4 resume for freelance web designers and developers. A services row with scope and rates sits right under the header, followed by clients by year on a thin timeline, then experience and education. Iris violet on a clean sans and serif pairing, no photo, clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume for freelance web designers and developers.
+
+## Keywords
+
+Indie resume template, Indie resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
